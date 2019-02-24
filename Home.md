@@ -51,9 +51,11 @@ Compile
 
 ## How to flash
 
+The module does not expose chip enable pin ('EN' pin 3), therefore the reset button needs to be manually pushed in order to switch between normal and programming mode (see [here](https://github.com/espressif/esptool/wiki/ESP32-Boot-Mode-Selection) for instructions how to enter to bootloader automatically).
+
 USB UART is configured in 3.3V mode.
 
-5V pin in ESP32-CAM module is connected to 5V external power supply
+5V pin in ESP32-CAM module is connected to 5V external power supply. 
 
 | USB UART   | ESP32-CAM  |
 |------------|------------|
@@ -64,7 +66,22 @@ USB UART is configured in 3.3V mode.
 | GND        | GND        |
 | VCC        |            |
 
+
+Enter programming mode 
+
+    miniterm.py /dev/ttyUSB0 115200 --dtr 1   # programming mode 
+    # press reset button on the module to enter programming mode
+
 For flashing run following command
 
     cd $MICROPYTHON/micropython/ports/esp32
     make deploy
+
+Then boot to normal mode
+
+    miniterm.py /dev/ttyUSB0 115200 --dtr 0   # normal mode 
+    # press reset button on the module to enter normal mode
+
+While running miniterm, you can press CTRL-T + CTRL-D to switch between DTR 0 and 1.
+
+
