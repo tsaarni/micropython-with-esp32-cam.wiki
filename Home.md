@@ -1,5 +1,5 @@
 
-# MicroPython on ESP32 with camera support
+# MicroPython on ESP32 with OV2640 camera module support
 
 ![Imgur](https://i.imgur.com/1eOJrXK.jpg)
 
