@@ -38,7 +38,7 @@ Clone the [esp32-camera-for-micropython](https://github.com/tsaarni/esp32-camera
     git clone https://github.com/tsaarni/esp32-camera-for-micropython.git
     export ESPIDF=~/packages/micropython/esp-idf
 
-Clone [micropython-with-esp32-cam] https://github.com/tsaarni/micropython-with-esp32-cam
+Clone [micropython-with-esp32-cam](https://github.com/tsaarni/micropython-with-esp32-cam)
 
     cd $MICROPYTHON
     git clone https://github.com/tsaarni/micropython-with-esp32-cam.git
