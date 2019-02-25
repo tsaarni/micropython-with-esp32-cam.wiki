@@ -3,15 +3,15 @@
 
 ![Imgur](https://i.imgur.com/8v4lsjd.jpg)
 
-This repository contains a fork of MicroPython that implements a Python module called `camera` for capturing images with OV2640 camera sensor.
+This repository contains a fork of [MicroPython](http://micropython.org/) that implements a Python module called `camera` for capturing images with OV2640 camera sensor.
 
-The python module is based on driver by Espressif (see [here](https://github.com/espressif/esp32-camera)).  It utilizes I2S to implement communications with the camera without external FIFO chip.  Very minor change was necessary to make the driver compatible with MicroPython, see for the fork [here](https://github.com/tsaarni/esp32-camera-for-micropython).  The driver is implemented in C and using it requires a custom build of MicroPython itself.  
+The python module is based on driver by Espressif (see [here](https://github.com/espressif/esp32-camera)).  It utilizes I2S to implement communications with the camera without external FIFO chip.  Very minor change was necessary to make the driver compatible with MicroPython, see fork [here](https://github.com/tsaarni/esp32-camera-for-micropython).  The driver is implemented in C.  Using it requires a custom build of MicroPython itself.  
 
-For an example how to use the camera in Python, see the repository [here](https://github.com/tsaarni/esp32-micropython-webcam).
+See the repository [here](https://github.com/tsaarni/esp32-micropython-webcam) for an example on how to use the camera in Python.
 
 The ESP32-CAM module in the picture is available from various places, see [here](https://www.banggood.com/Geekcreit-ESP32-CAM-WiFi-+-Bluetooth-Camera-Module-Development-Board-ESP32-With-Camera-Module-OV2640--p-1394679.html) for one reseller.  I believe these are based on [this](https://www.seeedstudio.com/ESP32-CAM-Development-Board-with-camer-p-3153.html) discontinued product.
 
-MicroPython logo is by MicroPython project (see [here](https://github.com/micropython/micropython/tree/master/logo)).
+The MicroPython logo in the picture above is by [MicroPython project](https://github.com/micropython/micropython/tree/master/logo).
 
 ## How to compile 
 
