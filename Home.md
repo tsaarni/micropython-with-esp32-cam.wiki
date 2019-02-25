@@ -5,7 +5,7 @@
 
 This repository contains a fork of MicroPython that implements a Python module called `camera` for capturing images with OV2640 camera sensor.
 
-The camera module is based on driver by Espressif (see [here](https://github.com/espressif/esp32-camera)) utilizing I2S support in ESP32 to implement to implement communication with the camera without FIFO.  Some changes were necessary to make it compatible with MicroPython, see for a fork [here](https://github.com/tsaarni/esp32-camera-for-micropython).
+The camera module is based on driver by Espressif (see [here](https://github.com/espressif/esp32-camera)) utilizing I2S to implement communications with the camera without external FIFO chip.  Very minor change was necessary to make the driver compatible with MicroPython, see for the fork [here](https://github.com/tsaarni/esp32-camera-for-micropython).
 
 For an example how to use the camera in Python, see the repository [here](https://github.com/tsaarni/esp32-micropython-webcam).
 
